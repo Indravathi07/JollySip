@@ -125,7 +125,7 @@ body{
 .card{
     background-color: white;
     border-radius:10px;
-    border-color:#5C2E16;
+    background-color:#F76595;
     height:100%;
     width:12%;
     flex-direction: column;
