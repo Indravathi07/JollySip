@@ -86,7 +86,7 @@ header img{
 .drink-menu label {
     display: block;
     font-size: 22px;
-    color: #F5E8B8;
+    color:#F76595;
     font-weight: bold;
     margin-bottom: 12px;
 }
@@ -96,8 +96,8 @@ header img{
     padding: 12px;
     border: 2px solid #C69B55;
     border-radius: 10px;
-    background-color: #F5E8B8;
-    color: #F5E8B8;
+    background-color:#F76595;
+    color:#F76595;
     font-size: 15px;
     cursor: pointer;
 }
@@ -140,7 +140,7 @@ body{
     background-color:#F5E8B8;
 }
 .card1{
-    background-color: #F5E8B8;
+    background-color:#F76595;
     border-radius:5px;
     height:100%;
     width:15%;
@@ -234,20 +234,6 @@ h3{
 .final{
     width:25%;
     height:100%;
-    background-color: #F5E8B8;
+    background-color:#f7e595;
 }
 
-.footer{
-    background-color:#5C2E16;
-    height:20%;
-    width:100%;
-}
-.apps{
-    display:flex;
-    gap:20px;
-    justify-content:right;
-}
-.footer img{
-    height:50px;
-    width:50px;
-}
